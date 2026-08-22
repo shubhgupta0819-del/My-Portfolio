@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubh Gupta | AI & ML Engineer | Data Engineering & Software Developer</title>
+    <meta name="description" content="Portfolio of Shubh Gupta - B.Tech CSE (AI & ML) student at GLA University. Specializing in Machine Learning, Data Engineering, ETL Pipelines, and Problem Solving.">
+    <meta name="keywords" content="Shubh Gupta, Portfolio, AI, Machine Learning, Data Engineering, ETL, Python, SQL, GLA University">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Ambient Particle Effect -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Shubh</span>
+                <span class="logo-accent">.dev</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#about" class="nav-link"><i class="fa-solid fa-user-tie"></i> About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                    <li class="nav-item"><a href="#profiles" class="nav-link"><i class="fa-solid fa-chart-line"></i> Profiles</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme" title="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary nav-cta">Let's Connect</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>Open to Opportunities & Internships</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Shubh Gupta</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        I am a <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        B.Tech CSE (AI & ML) student at GLA University passionate about engineering intelligent data pipelines, machine learning models, and efficient software solutions with Python, SQL, and modern data architectures.
+                    </p>
+
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-brain stat-icon"></i>
+                            <div>
+                                <span class="stat-num">AI & ML</span>
+                                <span class="stat-label">Specialization</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-database stat-icon"></i>
+                            <div>
+                                <span class="stat-num">ETL & SQL</span>
+                                <span class="stat-label">Data Engineering</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-code stat-icon"></i>
+                            <div>
+                                <span class="stat-num">DSA</span>
+                                <span class="stat-label">Problem Solver</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-solid fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+
+                    <div class="social-links hero-socials">
+                        <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shubh-gupta-198505377/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://leetcode.com/u/shubh_gupta123/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LeetCode Profile" title="LeetCode">
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+                        <a href="mailto:shubhgupta0819@gmail.com" class="social-icon" aria-label="Email Shubh" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="glass-terminal-card">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="terminal-title">developer@shubh-gupta: ~</div>
+                            <div class="terminal-lang">Python</div>
+                        </div>
+                        <div class="terminal-body">
+                            <pre><code><span class="code-keyword">class</span> <span class="code-class">ShubhGupta</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-param">self</span>):
+        <span class="code-param">self</span>.name = <span class="code-string">"Shubh Gupta"</span>
+        <span class="code-param">self</span>.degree = <span class="code-string">"B.Tech CSE (AI & ML)"</span>
+        <span class="code-param">self</span>.university = <span class="code-string">"GLA University, UP"</span>
+        <span class="code-param">self</span>.interests = [
+            <span class="code-string">"Machine Learning"</span>,
+            <span class="code-string">"Data Engineering & ETL"</span>,
+            <span class="code-string">"Data Structures & Algorithms"</span>,
+            <span class="code-string">"Stream & Batch Processing"</span>
+        ]
+        <span class="code-param">self</span>.primary_languages = [<span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"Java"</span>]
+
+    <span class="code-keyword">def</span> <span class="code-function">current_mission</span>(<span class="code-param">self</span>):
+        <span class="code-keyword">return</span> <span class="code-string">"Crafting scalable data systems & intelligent ML solutions."</span>
+
+<span class="code-comment"># Ready to contribute & innovate</span>
+shubh = <span class="code-class">ShubhGupta</span>()
+<span class="code-keyword">print</span>(shubh.current_mission())</code></pre>
+                        </div>
+                        <div class="terminal-footer">
+                            <span class="terminal-badge"><i class="fa-solid fa-bolt"></i> Fast Learner</span>
+                            <span class="terminal-badge"><i class="fa-solid fa-check-circle"></i> Clean Code</span>
+                            <span class="terminal-badge"><i class="fa-solid fa-server"></i> Scalable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Know Me Better</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <p class="section-subtitle">A glimpse into my background, core focus areas, and technical mindset.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card main-about">
+                        <div class="about-card-header">
+                            <i class="fa-solid fa-bullseye card-icon"></i>
+                            <h3>Career Objective & Vision</h3>
+                        </div>
+                        <p class="about-text">
+                            Motivated B.Tech CSE (Artificial Intelligence & Machine Learning) student with an intense passion for <strong>Machine Learning</strong>, <strong>Data Engineering</strong>, <strong>Software Development</strong>, and <strong>Algorithmic Problem Solving</strong>.
+                        </p>
+                        <p class="about-text">
+                            I am building an uncompromisingly solid foundation across Python, SQL, DBMS, Data Structures, and Machine Learning while architecting practical data pipelines and expanding my problem-solving capabilities through rigorous hands-on practice. I am actively seeking opportunities to apply my technical acumen, learn from real-world distributed architectures, and contribute with high energy to a forward-thinking engineering team.
+                        </p>
+
+                        <div class="highlights-container">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Logical & analytical mindset honed with daily DSA practice</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Hands-on experience in ETL pipelines & web data scraping</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Grounded understanding of AI/ML workflows & regression/classification</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Proficient in relational databases, complex queries, joins & schema design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-icon bg-cyan">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                            <h4>AI & Machine Learning</h4>
+                            <p>Data preprocessing, feature scaling, regression, classification models, evaluation metrics, and predictive analytics.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon bg-blue">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                            <h4>Data Engineering & ETL</h4>
+                            <p>Architecting end-to-end extraction, transformation, data validation, and automated loading into SQL databases.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon bg-purple">
+                                <i class="fa-solid fa-cubes"></i>
+                            </div>
+                            <h4>Algorithms & Problem Solving</h4>
+                            <p>Mastering time-complexity optimization, arrays, strings, searching, sorting, and algorithmic patterns on LeetCode.</p>
+                        </div>
+
+                        <div class="pillar-card">
+                            <div class="pillar-icon bg-emerald">
+                                <i class="fa-solid fa-cloud"></i>
+                            </div>
+                            <h4>Cloud & Big Data Ecosystem</h4>
+                            <p>Exploring Apache Kafka, Spark Streaming/Flink architectures, Apache Airflow orchestration, and Microsoft Azure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">My Arsenal</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                    <p class="section-subtitle">The tools, languages, and frameworks I leverage to solve complex engineering challenges.</p>
+                </div>
+
+                <!-- Skill Filter Tabs -->
+                <div class="skill-filters">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="programming">Languages & DB</button>
+                    <button class="filter-btn" data-filter="data-ml">AI / ML & Analytics</button>
+                    <button class="filter-btn" data-filter="engineering">Data Engineering</button>
+                    <button class="filter-btn" data-filter="web-tools">Web & Developer Tools</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming & Database -->
+                    <div class="skill-category-card" data-category="programming">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-brands fa-python"></i> <span>Python</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-java"></i> <span>Java</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-database"></i> <span>SQL</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-js"></i> <span>JavaScript (Fundamentals)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category-card" data-category="programming">
+                        <div class="category-header">
+                            <i class="fa-solid fa-server"></i>
+                            <h3>Database & SQL Systems</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-solid fa-database"></i> <span>MySQL</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-file-code"></i> <span>SQLite</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-diagram-project"></i> <span>DBMS & Schema Design</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-filter"></i> <span>Complex SQL Queries</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-link"></i> <span>Joins & Aggregations</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-layer-group"></i> <span>GROUP BY / HAVING</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Data & Machine Learning -->
+                    <div class="skill-category-card" data-category="data-ml">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>Data & Machine Learning</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-solid fa-microchip"></i> <span>ML Fundamentals</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-table-cells"></i> <span>Pandas</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-calculator"></i> <span>NumPy</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-broom"></i> <span>Data Cleaning & Imputation</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-sliders"></i> <span>Feature Scaling</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-chart-line"></i> <span>Regression & Classification</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-chart-pie"></i> <span>Data Visualization</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Data Engineering & Streaming -->
+                    <div class="skill-category-card" data-category="engineering">
+                        <div class="category-header">
+                            <i class="fa-solid fa-gears"></i>
+                            <h3>Data Engineering & Streaming</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-solid fa-pipe-valve"></i> <span>ETL Pipelines</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-spider"></i> <span>Web Scraping</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-boxes-stacked"></i> <span>Batch Processing</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-wave-square"></i> <span>Stream Processing</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-wind"></i> <span>Apache Airflow (Concepts)</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-network-wired"></i> <span>Apache Kafka (Concepts)</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-bolt"></i> <span>Spark Streaming / Flink</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Web & Backend -->
+                    <div class="skill-category-card" data-category="web-tools">
+                        <div class="category-header">
+                            <i class="fa-solid fa-globe"></i>
+                            <h3>Web & Backend Development</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-solid fa-flask"></i> <span>Flask</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-paper-plane"></i> <span>Requests</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-code-branch"></i> <span>BeautifulSoup</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-html5"></i> <span>HTML5</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-css3-alt"></i> <span>CSS3</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Developer Tools & Cloud -->
+                    <div class="skill-category-card" data-category="web-tools">
+                        <div class="category-header">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <h3>Developer Tools & Foundations</h3>
+                        </div>
+                        <div class="skills-chips">
+                            <div class="skill-chip"><i class="fa-brands fa-git-alt"></i> <span>Git</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-github"></i> <span>GitHub</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-terminal"></i> <span>VS Code</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-book-open"></i> <span>Jupyter Notebook</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-kaggle"></i> <span>Kaggle</span></div>
+                            <div class="skill-chip"><i class="fa-brands fa-microsoft"></i> <span>Microsoft Azure Concepts</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-chart-simple"></i> <span>Power BI Fundamentals</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-users-gear"></i> <span>Agile & Scrum</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-laptop"></i> <span>Operating Systems</span></div>
+                            <div class="skill-chip"><i class="fa-solid fa-sitemap"></i> <span>Data Structures & Algorithms</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Hands-On Work</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <p class="section-subtitle">Practical applications spanning ETL data pipelines, streaming architectures, and ML models.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card featured-project">
+                        <div class="project-banner">
+                            <div class="project-tag">ETL & Data Engineering</div>
+                            <div class="project-status">Completed & Tested</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Job Listings Data Pipeline</h3>
+                            <p class="project-tagline">Automated Web Scraping, Data Cleaning & Relational Storage</p>
+                            <p class="project-description">
+                                Developed an end-to-end automated ETL workflow engineered to extract real-time job posting information from online web sources, transform and clean unstructured data, and persist it into SQL databases for high-speed analytics.
+                            </p>
+                            
+                            <div class="project-features">
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Automated extraction of title, company, location & date posted via BeautifulSoup & Requests.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Data cleaning with Pandas: duplicate elimination, null imputation & standardizing formats.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Structured schema storage in MySQL/SQLite with optimized indexing for analytical queries.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Deep analytical aggregations: jobs by geography and top hiring organizations.</span>
+                                </div>
+                            </div>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">BeautifulSoup</span>
+                                <span class="tech-badge">Requests</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">SQLite</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Repository
+                                </a>
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('etl')">
+                                    <i class="fa-solid fa-circle-info"></i> Pipeline Architecture
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">Distributed Streaming</div>
+                            <div class="project-status">System Design</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Smart Energy Data Streaming Pipeline</h3>
+                            <p class="project-tagline">Real-Time Sensor Telemetry Ingestion & Stream Processing Design</p>
+                            <p class="project-description">
+                                Designed a scalable, high-throughput stream processing architecture for ingesting, transforming, and monitoring continuously generated smart energy sensor data.
+                            </p>
+
+                            <div class="project-features">
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Kafka ingestion layer handling distributed sensor event topics.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Real-time stream computations using Spark Streaming / Flink paradigms.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Orchestrated workflow monitoring & alerting with Apache Airflow.</span>
+                                </div>
+                            </div>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Apache Kafka</span>
+                                <span class="tech-badge">Spark Streaming</span>
+                                <span class="tech-badge">Apache Flink</span>
+                                <span class="tech-badge">Apache Airflow</span>
+                                <span class="tech-badge">Time-Series Data</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('streaming')">
+                                    <i class="fa-solid fa-diagram-project"></i> View Architecture
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">Machine Learning & Analytics</div>
+                            <div class="project-status">Practice & Research</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">ML Model Lab & Data Analysis Suite</h3>
+                            <p class="project-tagline">Exploratory Data Analysis & Supervised Learning Algorithms</p>
+                            <p class="project-description">
+                                Comprehensive hands-on implementation of machine learning workflows, statistical distribution analysis, preprocessing pipelines, and model evaluation metrics.
+                            </p>
+
+                            <div class="project-features">
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Implemented linear regression, classification & logistic algorithms from core principles.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Robust data preprocessing: standard scaling, min-max normalization & outlier detection.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Statistical testing & metric evaluation (Precision, Recall, F1-Score, RMSE).</span>
+                                </div>
+                            </div>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">NumPy</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">Scikit-Learn</span>
+                                <span class="tech-badge">Data Visualization</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Notebooks
+                                </a>
+                                <button class="btn btn-sm btn-primary" onclick="openProjectModal('ml')">
+                                    <i class="fa-solid fa-chart-line"></i> Insights
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">DSA & Problem Solving</div>
+                            <div class="project-status">Active Daily</div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Algorithmic Problem Solving Suite</h3>
+                            <p class="project-tagline">Data Structures & Competitive Coding Solutions</p>
+                            <p class="project-description">
+                                Structured repository of algorithmic solutions covering arrays, two-pointers, sliding window, searching, sorting, and recursion across LeetCode and competitive programming platforms.
+                            </p>
+
+                            <div class="project-features">
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Focus on writing clean, optimal time and space complexity solutions.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Structured problem categorization: Two Pointers, Hash Maps, Binary Search.</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fa-solid fa-check"></i>
+                                    <span>Active profile maintenance on LeetCode with continuous streak.</span>
+                                </div>
+                            </div>
+
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">Data Structures</span>
+                                <span class="tech-badge">Algorithms</span>
+                                <span class="tech-badge">LeetCode</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://leetcode.com/u/shubh_gupta123/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> LeetCode Profile
+                                </a>
+                                <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Solutions Repo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Academic Journey -->
+        <section class="section education-section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Academic Milestones</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Coursework</span></h2>
+                    <p class="section-subtitle">Strong academic foundation in computer science, mathematics, and artificial intelligence.</p>
+                </div>
+
+                <div class="education-grid">
+                    <div class="timeline">
+                        <!-- College -->
+                        <div class="timeline-card active-card">
+                            <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="timeline-content">
+                                <div class="timeline-badge">Currently Pursuing</div>
+                                <h3 class="degree-title">B.Tech — Computer Science & Engineering</h3>
+                                <div class="specialization-tag"><i class="fa-solid fa-brain"></i> Specialization in Artificial Intelligence & Machine Learning</div>
+                                <h4 class="institute-name"><i class="fa-solid fa-building-columns"></i> GLA University, Uttar Pradesh</h4>
+                                <p class="timeline-desc">
+                                    Immersed in advanced computational concepts, distributed database systems, cloud fundamentals, machine learning architectures, and modern software engineering paradigms.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Class XII -->
+                        <div class="timeline-card">
+                            <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+                            <div class="timeline-content">
+                                <div class="timeline-badge success">Percentage: 74.20%</div>
+                                <h3 class="degree-title">Senior Secondary (Class XII)</h3>
+                                <div class="specialization-tag"><i class="fa-solid fa-book"></i> UP Board — Science Stream</div>
+                                <h4 class="institute-name"><i class="fa-solid fa-location-dot"></i> Adarsh Janta Vidhyalaya, Bewar, Mainpuri, UP</h4>
+                                <p class="timeline-desc">
+                                    Built a rigorous mathematical and logical foundation across Physics, Chemistry, and Advanced Mathematics.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Class X -->
+                        <div class="timeline-card">
+                            <div class="timeline-icon"><i class="fa-solid fa-award"></i></div>
+                            <div class="timeline-content">
+                                <div class="timeline-badge success">Percentage: 71.20%</div>
+                                <h3 class="degree-title">High School (Class X)</h3>
+                                <div class="specialization-tag"><i class="fa-solid fa-certificate"></i> UP Board — General Science & Mathematics</div>
+                                <h4 class="institute-name"><i class="fa-solid fa-location-dot"></i> Adarsh Janta Vidhyalaya, Bewar, Mainpuri, UP</h4>
+                                <p class="timeline-desc">
+                                    Established core analytical foundations and academic excellence in sciences and mathematics.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Relevant Coursework & Strengths -->
+                    <div class="coursework-column">
+                        <div class="coursework-card">
+                            <div class="card-title-group">
+                                <i class="fa-solid fa-book-bookmark"></i>
+                                <h3>Relevant Coursework</h3>
+                            </div>
+                            <div class="coursework-tags">
+                                <span class="c-tag">Data Structures & Algorithms</span>
+                                <span class="c-tag">Database Management Systems</span>
+                                <span class="c-tag">Operating Systems</span>
+                                <span class="c-tag">Machine Learning</span>
+                                <span class="c-tag">Artificial Intelligence Fundamentals</span>
+                                <span class="c-tag">Data Engineering</span>
+                                <span class="c-tag">SQL & Relational Databases</span>
+                                <span class="c-tag">Web Development Fundamentals</span>
+                                <span class="c-tag">Cloud Computing Fundamentals</span>
+                                <span class="c-tag">Software Engineering</span>
+                                <span class="c-tag">Agile & Scrum</span>
+                            </div>
+                        </div>
+
+                        <div class="strengths-card">
+                            <div class="card-title-group">
+                                <i class="fa-solid fa-gem"></i>
+                                <h3>Core Strengths</h3>
+                            </div>
+                            <div class="strengths-list">
+                                <div class="strength-item">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                    <div>
+                                        <strong>Problem-Solving Mindset:</strong>
+                                        <p>Approaching challenges with structured logical breakdowns.</p>
+                                    </div>
+                                </div>
+                                <div class="strength-item">
+                                    <i class="fa-solid fa-rocket"></i>
+                                    <div>
+                                        <strong>Rapid Self-Learner:</strong>
+                                        <p>Quickly grasping emerging tools, frameworks, and cloud services.</p>
+                                    </div>
+                                </div>
+                                <div class="strength-item">
+                                    <i class="fa-solid fa-chart-pie"></i>
+                                    <div>
+                                        <strong>Data-Driven Focus:</strong>
+                                        <p>Passionate about uncovering insights from raw data pipelines.</p>
+                                    </div>
+                                </div>
+                                <div class="strength-item">
+                                    <i class="fa-solid fa-people-group"></i>
+                                    <div>
+                                        <strong>Collaborative & Agile:</strong>
+                                        <p>Adaptable team player eager to build production-grade solutions.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coding Profiles & Professional Presence -->
+        <section class="section profiles-section" id="profiles">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Verified Profiles</span>
+                    <h2 class="section-title">Coding & <span class="gradient-text">Profiles</span></h2>
+                    <p class="section-subtitle">Explore my verified coding activity, repositories, and professional network.</p>
+                </div>
+
+                <div class="profiles-grid">
+                    <!-- LeetCode Card -->
+                    <div class="profile-card leetcode-card">
+                        <div class="profile-card-top">
+                            <div class="profile-brand-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <span class="profile-handle">@shubh_gupta123</span>
+                        </div>
+                        <h3 class="profile-name">LeetCode</h3>
+                        <p class="profile-bio">Actively solving algorithmic problems focusing on Arrays, Strings, Searching, Two Pointers, and optimized Data Structures.</p>
+                        
+                        <div class="profile-metrics">
+                            <div class="metric-box">
+                                <span class="metric-val">Daily</span>
+                                <span class="metric-label">Practice</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">Python / Java</span>
+                                <span class="metric-label">Core Solvers</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">DSA</span>
+                                <span class="metric-label">Mastery Track</span>
+                            </div>
+                        </div>
+
+                        <a href="https://leetcode.com/u/shubh_gupta123/" target="_blank" rel="noopener noreferrer" class="btn btn-profile">
+                            <span>Visit LeetCode Profile</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- GitHub Card -->
+                    <div class="profile-card github-card">
+                        <div class="profile-card-top">
+                            <div class="profile-brand-icon">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <span class="profile-handle">@shubhgupta0819-del</span>
+                        </div>
+                        <h3 class="profile-name">GitHub</h3>
+                        <p class="profile-bio">Hosting source code for ETL data pipelines, web scrapers, machine learning experiments, and algorithmic solution notebooks.</p>
+                        
+                        <div class="profile-metrics">
+                            <div class="metric-box">
+                                <span class="metric-val">Open Source</span>
+                                <span class="metric-label">Code Repos</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">ETL & ML</span>
+                                <span class="metric-label">Projects</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">Git</span>
+                                <span class="metric-label">Version Control</span>
+                            </div>
+                        </div>
+
+                        <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="btn btn-profile">
+                            <span>Visit GitHub Profile</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+
+                    <!-- LinkedIn Card -->
+                    <div class="profile-card linkedin-card">
+                        <div class="profile-card-top">
+                            <div class="profile-brand-icon">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <span class="profile-handle">shubh-gupta-198505377</span>
+                        </div>
+                        <h3 class="profile-name">LinkedIn</h3>
+                        <p class="profile-bio">Connecting with technology leaders, engineers, data scientists, and collaborating on impactful internship & software opportunities.</p>
+                        
+                        <div class="profile-metrics">
+                            <div class="metric-box">
+                                <span class="metric-val">GLA Univ</span>
+                                <span class="metric-label">Community</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">AI / Data</span>
+                                <span class="metric-label">Network</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-val">Active</span>
+                                <span class="metric-label">Open to Roles</span>
+                            </div>
+                        </div>
+
+                        <a href="https://www.linkedin.com/in/shubh-gupta-198505377/" target="_blank" rel="noopener noreferrer" class="btn btn-profile">
+                            <span>Connect on LinkedIn</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                    <p class="section-subtitle">Have an opportunity, internship, or collaborative project in mind? Reach out!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Card -->
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <p class="contact-intro">Feel free to message me anytime. I am eager to discuss internship roles, data engineering challenges, or collaborative AI/ML projects.</p>
+
+                        <div class="contact-details">
+                            <a href="mailto:shubhgupta0819@gmail.com" class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="detail-label">Email Me</span>
+                                    <span class="detail-val">shubhgupta0819@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-val">Uttar Pradesh, India</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div>
+                                    <span class="detail-label">University</span>
+                                    <span class="detail-val">GLA University, Mathura, UP</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials-box">
+                            <span class="socials-title">Follow & Network</span>
+                            <div class="social-links">
+                                <a href="https://github.com/shubhgupta0819-del" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://www.linkedin.com/in/shubh-gupta-198505377/" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://leetcode.com/u/shubh_gupta123/" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fa-solid fa-code"></i></a>
+                                <a href="mailto:shubhgupta0819@gmail.com" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Contact Form -->
+                    <div class="contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-heading input-icon"></i>
+                                    <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Project Collaboration" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fa-solid fa-message input-icon"></i>
+                                    <textarea id="message" name="message" rows="4" placeholder="Hi Shubh, I reviewed your portfolio and would like to discuss..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Shubh</span>
+                    <span class="logo-accent">Gupta</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-tagline">Building scalable data pipelines & machine learning solutions.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#profiles">Profiles</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-right">
+                <p>&copy; <span id="current-year"></span> Shubh Gupta. All rights reserved.</p>
+                <p class="declaration-note">B.Tech CSE (AI & ML) — GLA University</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-overlay" onclick="closeProjectModal()"></div>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="modal-title">Project Details</h3>
+                <button class="modal-close" onclick="closeProjectModal()" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content" id="modal-content">
+                <!-- Dynamically populated via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check toast-icon"></i>
+        <div class="toast-message" id="toast-message">Message sent successfully!</div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
